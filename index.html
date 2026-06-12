@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Gigante Supermarket | Tu Carnicería y Tienda de Confianza en Perth Amboy</title>
+    <!-- Google Fonts para excelente legibilidad y diseño premium -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome para iconos atractivos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Archivo de estilos personalizado -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- BARRA DE AVISO SUPERIOR -->
+    <div class="top-announcement">
+        <i class="fa-solid fa-clock"></i> 
+        <span>Abierto de Lunes a Domingo hasta las 11:00 PM</span>
+    </div>
+
+    <!-- NAVEGACIÓN PRINCIPAL -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <i class="fa-solid fa-shop"></i> EL GIGANTE <span class="highlight">SUPERMARKET</span>
+            </a>
+            
+            <div class="nav-links" id="nav-links-menu">
+                <a href="#inicio" class="nav-item">Inicio</a>
+                <a href="#carniceria" class="nav-item active-meat"><i class="fa-solid fa-drumstick-bite"></i> Carnicería</a>
+                <a href="#especialidades" class="nav-item">Especialidades</a>
+                <a href="#contacto" class="nav-item">Contacto</a>
+                <a href="#opiniones" class="nav-item">Opiniones</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="tel:7323242952" class="btn-call">
+                    <i class="fa-solid fa-phone"></i> 
+                    <span class="text-desktop">(732) 324-2952</span>
+                    <span class="text-mobile">Llamar</span>
+                </a>
+                <button id="menu-toggle" class="menu-hamburger" aria-label="Abrir Menú">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-badge">
+                <i class="fa-solid fa-star"></i> 4.8 ★ El Favorito de Perth Amboy
+            </span>
+            <h1 class="hero-title">
+                El Sabor de tu Tierra <br>
+                <span class="hero-title-gradient">Fresco, auténtico y al mejor precio</span>
+            </h1>
+            <p class="hero-description">
+                ¡Tu despensa completa en Perth Amboy! Descubre nuestra carnicería tradicional con cortes premium a tu gusto, frutas y vegetales frescos, abarrotes de tu país y las empanadas más ricas del área.
+            </p>
+            <div class="hero-buttons">
+                <a href="#carniceria" class="btn btn-primary">
+                    <i class="fa-solid fa-circle-check"></i> Explorar Carnicería
+                </a>
+                <a href="https://www.google.com/maps/dir/?api=1&destination=216+New+Brunswick+Ave,+Perth+Amboy,+NJ+08861" target="_blank" class="btn btn-secondary">
+                    <i class="fa-solid fa-location-dot"></i> ¿Cómo Llegar? (GPS)
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- SECCIÓN DE CARNES (Interactivas y Optimizadas) -->
+        <section id="carniceria" class="meat-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle"><i class="fa-solid fa-medal"></i> CALIDAD DE PRIMERA</span>
+                    <h2 class="section-title">Nuestra Carnicería Tradicional</h2>
+                    <p class="section-description">
+                        Cortamos la carne al momento y exactamente como a ti te gusta. Elige de nuestro mostrador fresco las piezas más jugosas para tus guisos diarios y parrilladas familiares.
+                    </p>
+                </div>
+
+                <!-- Pestañas de Selección (Deslizables en móvil) -->
+                <div class="tabs-slider no-scrollbar">
+                    <button onclick="switchTab('res')" id="btn-res" class="tab-btn active">
+                        <i class="fa-solid fa-cow"></i> Carne de Res
+                    </button>
+                    <button onclick="switchTab('cerdo')" id="btn-cerdo" class="tab-btn">
+                        <i class="fa-solid fa-piggy-bank"></i> Carne de Cerdo
+                    </button>
+                    <button onclick="switchTab('aves')" id="btn-aves" class="tab-btn">
+                        <i class="fa-solid fa-egg"></i> Aves y Pollo
+                    </button>
+                    <button onclick="switchTab('preparados')" id="btn-preparados" class="tab-btn">
+                        <i class="fa-solid fa-fire-burner"></i> Carnes Preparadas
+                    </button>
+                </div>
+
+                <!-- Contenedor de Contenidos -->
+                <div class="tab-container-box">
+                    
+                    <!-- TAB: RES -->
+                    <div id="tab-res" class="tab-content block-content">
+                        <div class="tab-grid">
+                            <div class="tab-image-wrapper">
+                                <img src="https://thefoodtech.com/wp-content/uploads/2022/01/carne-res-EUA-scaled.jpg" alt="Carne de Res Premium">
+                                <span class="image-badge badge-red">Corte del Día</span>
+                            </div>
+                            <div class="tab-text-wrapper">
+                                <h3>La Mejor Carne de Res</h3>
+                                <p>Seleccionamos reses de alta calidad para ofrecerte los cortes ideales para sopas, bistecs, estofados o la famosa carne asada del fin de semana.</p>
+                                <ul class="meat-list">
+                                    <li><i class="fa-solid fa-check"></i> Bistec de Palomilla y Flank Steak (Falda)</li>
+                                    <li><i class="fa-solid fa-check"></i> Carne para Guisar jugosa, limpia y suave</li>
+                                    <li><i class="fa-solid fa-check"></i> Carne Molida fresca preparada a diario</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TAB: CERDO -->
+                    <div id="tab-cerdo" class="tab-content hidden-content">
+                        <div class="tab-grid">
+                            <div class="tab-image-wrapper">
+                                <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=600" alt="Carne de Cerdo Fresca">
+                                <span class="image-badge badge-orange">Sabor de Casa</span>
+                            </div>
+                            <div class="tab-text-wrapper">
+                                <h3>Carne de Cerdo Fresca</h3>
+                                <p>El ingrediente estrella para el pernil de tus fiestas, chuletas crujientes y los chicharrones tradicionales que le gustan al barrio.</p>
+                                <ul class="meat-list">
+                                    <li><i class="fa-solid fa-check"></i> Chuletas de Cerdo con y sin hueso</li>
+                                    <li><i class="fa-solid fa-check"></i> Costillas de Cerdo carnosas y tiernas</li>
+                                    <li><i class="fa-solid fa-check"></i> Pernil entero listo para el horno</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TAB: AVES -->
+                    <div id="tab-aves" class="tab-content hidden-content">
+                        <div class="tab-grid">
+                            <div class="tab-image-wrapper">
+                                <img src="https://images.unsplash.com/photo-1604503468506-a8da13d82791?auto=format&fit=crop&q=80&w=600" alt="Pollo y Aves">
+                                <span class="image-badge badge-yellow">100% Fresco</span>
+                            </div>
+                            <div class="tab-text-wrapper">
+                                <h3>Pollo y Aves de Granja</h3>
+                                <p>Aves frescas enteras o cortadas al momento, excelentes para caldos reconfortantes, pollos asados o guisados tradicionales llenos de sazón.</p>
+                                <ul class="meat-list">
+                                    <li><i class="fa-solid fa-check"></i> Pechugas limpias (con o sin hueso)</li>
+                                    <li><i class="fa-solid fa-check"></i> Muslos, Encuentros y Alitas súper frescas</li>
+                                    <li><i class="fa-solid fa-check"></i> Pollo entero limpio listo para rellenar</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TAB: PREPARADOS -->
+                    <div id="tab-preparados" class="tab-content hidden-content">
+                        <div class="tab-grid">
+                            <div class="tab-image-wrapper">
+                                <img src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&q=80&w=600" alt="Carnes Adobadas">
+                                <span class="image-badge badge-green">Listo para Cocinar</span>
+                            </div>
+                            <div class="tab-text-wrapper">
+                                <h3>Carnes Preparadas y Adobadas</h3>
+                                <p>Te ahorramos tiempo en la cocina con nuestras carnes marinadas todos los días con nuestra receta secreta y sazón criollo tradicional.</p>
+                                <ul class="meat-list">
+                                    <li><i class="fa-solid fa-check"></i> Carne Marinada especial para Asar / Parrilla</li>
+                                    <li><i class="fa-solid fa-check"></i> Bistec Encebollado y Adobado listo para el sartén</li>
+                                    <li><i class="fa-solid fa-check"></i> Pinchos y masas sazonadas al gusto</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN DE INFORMACIÓN Y CONTACTO -->
+        <section id="contacto" class="info-section">
+            <div class="info-grid">
+                <!-- Tarjeta Ubicación -->
+                <div class="info-card">
+                    <div class="card-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                    <h3>Nuestra Ubicación</h3>
+                    <p>216 New Brunswick Ave<br>Perth Amboy, NJ 08861</p>
+                    <a href="https://www.google.com/maps/dir/?api=1&destination=216+New+Brunswick+Ave,+Perth+Amboy,+NJ+08861" target="_blank" class="card-link">
+                        Ver indicaciones GPS <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Tarjeta Horarios -->
+                <div class="info-card">
+                    <div class="card-icon"><i class="fa-solid fa-clock"></i></div>
+                    <h3>Horarios de Atención</h3>
+                    <p class="schedule-days">Abierto todos los días:</p>
+                    <p class="schedule-hours">Hasta las 11:00 P.M.</p>
+                    <span class="status-badge">
+                        <span class="ping-circle"></span> ¡Abierto Ahora!
+                    </span>
+                </div>
+
+                <!-- Tarjeta Teléfono -->
+                <div class="info-card">
+                    <div class="card-icon"><i class="fa-solid fa-phone-volume"></i></div>
+                    <h3>Contacto Directo</h3>
+                    <p>¿Quieres consultar disponibilidad o apartar un corte?</p>
+                    <a href="tel:7323242952" class="phone-link">(732) 324-2952</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN DE ESPECIALIDADES -->
+        <section id="especialidades" class="specialties-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title dark-text">Lo Más Deseado de la Tienda</h2>
+                    <p class="section-description dark-sub">Además de nuestra carnicería premium, ofrecemos una variedad espectacular para tu mesa diaria.</p>
+                </div>
+
+                <div class="specialties-grid">
+                    <div class="specialty-card border-amber">
+                        <div class="specialty-icon text-amber"><i class="fa-solid fa-bowl-food"></i></div>
+                        <h3>¡Las Mejores Empanadas!</h3>
+                        <p>Nuestros clientes lo confirman en sus reseñas: calientitas, súper crujientes por fuera y rellenas con el mejor sazón tradicional del área.</p>
+                    </div>
+                    <div class="specialty-card border-green">
+                        <div class="specialty-icon text-green"><i class="fa-solid fa-leaf"></i></div>
+                        <h3>Frutas y Vegetales del Campo</h3>
+                        <p>Plátanos verdes y maduros, aguacates perfectos, cilantro, raíces y víveres frescos seleccionados todos los días para tu hogar.</p>
+                    </div>
+                    <div class="specialty-card border-red">
+                        <div class="specialty-icon text-red"><i class="fa-solid fa-users"></i></div>
+                        <h3>Atención en tu Idioma</h3>
+                        <p>Somos tu bodega y supermercado familiar vecino. Te garantizamos una atención rápida, amable, servicial y un ambiente impecable.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN DE RESEÑAS -->
+        <section id="opiniones" class="reviews-section">
+            <div class="section-container">
+                <div class="reviews-header">
+                    <span class="reviews-subtitle">LA OPINIÓN DE LA COMUNIDAD</span>
+                    <h2>Reseñas Reales de Google Maps</h2>
+                    <div class="rating-box">
+                        <span class="rating-score">4.8</span>
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="rating-count">(5 reseñas)</span>
+                    </div>
+                </div>
+
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <p class="review-text">"Freshh products and a great customer svc."</p>
+                        <div class="review-user">
+                            <div class="user-avatar">JN</div>
+                            <div class="user-info">
+                                <h4>Jose Nunez</h4>
+                                <div class="user-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <p class="review-text">"Best empanadas in the area!"</p>
+                        <div class="review-user">
+                            <div class="user-avatar">NM</div>
+                            <div class="user-info">
+                                <h4>Nicole Marte</h4>
+                                <div class="user-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <p class="review-text">"Good supermarket…."</p>
+                        <div class="review-user">
+                            <div class="user-avatar">AM</div>
+                            <div class="user-info">
+                                <h4>Angel Molina <span class="badge-guide">Guía</span></h4>
+                                <div class="user-stars">
+                                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ACCIONES FLOTANTES (Solo Móvil) -->
+    <div class="floating-actions">
+        <a href="https://www.google.com/maps/dir/?api=1&destination=216+New+Brunswick+Ave,+Perth+Amboy,+NJ+08861" target="_blank" class="float-btn float-gps" aria-label="Abrir GPS">
+            <i class="fa-solid fa-location-arrow"></i>
+        </a>
+        <a href="tel:7323242952" class="float-btn float-phone" aria-label="Llamar">
+            <i class="fa-solid fa-phone"></i>
+        </a>
+    </div>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+        <div class="footer-container">
+            <h3>EL GIGANTE SUPERMARKET</h3>
+            <p class="footer-address">216 New Brunswick Ave, Perth Amboy, NJ 08861</p>
+            <p class="footer-phone">Teléfono: <a href="tel:7323242952">(732) 324-2952</a></p>
+            <hr class="footer-divider">
+            <p class="footer-copy">&copy; 2026 El Gigante Supermarket. Todos los derechos reservados.<br>Diseñado para la comunidad de Perth Amboy, NJ.</p>
+        </div>
+    </footer>
+
+    <!-- Archivo JS personalizado -->
+    <script src="script.js"></script>
+</body>
+</html>
